@@ -1,0 +1,16 @@
+# Go for slab: its files, its projects and its language server
+
+use slab.language
+
+language.add(language.language{
+    name: "go",
+    title: "Go",
+    files: { go: "go" },
+    projects: [
+        language.project{ file: "go.work", check: "" },
+        language.project{ file: "go.mod", check: "go vet ./..." }
+    ],
+    timeout: 60,
+    runs: "Runs the go command to load the project, which downloads modules that are missing. No code of the project runs",
+    install: "Install it with: go install golang.org/x/tools/gopls@latest"
+})

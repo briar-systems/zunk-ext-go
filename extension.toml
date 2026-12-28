@@ -1,0 +1,11 @@
+name     = "go"
+version  = "0.1.0"
+about    = "Go language support"
+requires = ["lsp"]
+
+[setting.server]
+about   = "The language server's program."
+default = "gopls"
+
+[grant]
+run = ["$server"]

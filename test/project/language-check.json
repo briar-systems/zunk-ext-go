@@ -1,0 +1,26 @@
+{
+    "language": "go",
+    "file": "main.go",
+    "definition": {
+        "of": "= one",
+        "in": "one.go"
+    },
+    "symbol": {
+        "query": "one",
+        "in": "one.go"
+    },
+    "mistakes": [
+        {
+            "path": "main.go",
+            "old": "one()",
+            "new": "\"a\" + one()",
+            "said": "mismatched types"
+        },
+        {
+            "path": "one.go",
+            "old": "func one()",
+            "new": "func gone()",
+            "said": "undefined: one"
+        }
+    ]
+}

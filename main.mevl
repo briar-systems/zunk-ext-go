@@ -1,6 +1,6 @@
-# Go for slab: its files, its projects and its language server
+# Go for zunk: its files, its projects and its language server
 
-use slab.language
+use zunk.language
 
 language.add(language.language{
     name: "go",
